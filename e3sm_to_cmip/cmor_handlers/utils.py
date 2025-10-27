@@ -256,7 +256,6 @@ def _derive_handler(
         If a matching handler could not be derived using the input E3SM
         variables.
     """
-    matching_handler = None
 
     for handler in handlers:
         if all(var in e3sm_vars for var in handler["raw_variables"]):
